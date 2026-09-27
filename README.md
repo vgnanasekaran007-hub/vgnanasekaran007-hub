@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/portrait.svg" alt="Dot Matrix Portrait" width="300" />
+<img src="assets/portrait.svg" alt="Dot Matrix Portrait" width="350" />
 
 <br/>
 
